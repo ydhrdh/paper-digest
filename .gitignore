@@ -1,0 +1,10 @@
+# Generated library and local papers
+papers_library.md
+papers/
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
